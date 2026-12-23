@@ -1,0 +1,5 @@
+/sw.js
+  Cache-Control: public, max-age=0, must-revalidate
+/*
+  Permissions-Policy: geolocation=(self), screen-wake-lock=(self), autoplay=(self)
+  X-Content-Type-Options: nosniff
